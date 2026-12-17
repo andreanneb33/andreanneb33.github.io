@@ -343,8 +343,6 @@ window.FRENCH = {
     "Étudier les apps concurrentes",
   "I benchmarked what competitor apps offered, then documented every Rakuten delivery method and option, along with their rules, such as whether each one was available to individual sellers or only to professional merchants. I then tested the solution through unmoderated tests on Maze. Finally, I documented everything in Figma for the developers.":
     "J’ai étudié ce que proposaient les apps concurrentes, puis documenté tous les modes et options de livraison de Rakuten avec leurs règles, par exemple s’ils étaient ouverts aux vendeurs particuliers ou réservés aux marchands professionnels. J’ai ensuite testé la solution avec des tests non modérés sur Maze. Enfin, j’ai tout documenté dans Figma pour les développeurs.",
-  "Every state of the delivery component, documented for developers":
-    "Tous les états du composant de livraison, documentés pour les développeurs",
   "Solution rolled out on app and mobile web":
     "Une solution déployée sur l’app et le web mobile",
   "I designed a modal, opened from the product page, that groups every delivery method by type. The product page still highlights the cheapest option, with badges showing whether the item is shipped by Rakuten, eligible for fast delivery, or arrives before Christmas. Inside the modal, these badges are explained, so buyers know exactly what “Shipped by Rakuten” or “Fast delivery” means.":
@@ -577,14 +575,6 @@ window.FRENCH = {
     "Page produit avec ses badges de livraison et la modale des options de livraison, légèrement animées",
   "Product page with its delivery information, and the delivery options modal in front":
     "Page produit avec ses informations de livraison, et la modale des options de livraison devant",
-  "Table of every state of the delivery component by badge and product type":
-    "Tableau de tous les états du composant de livraison par badge et type de produit",
-  "Product page highlighting the cheapest delivery option":
-    "Page produit qui met en avant l’option de livraison la moins chère",
-  "Delivery options modal explaining the fast delivery badge":
-    "Modale des options de livraison qui explique le badge livraison rapide",
-  "Delivery options modal explaining the shipped by Rakuten badge":
-    "Modale des options de livraison qui explique le badge expédié par Rakuten",
   "New Mon MQS page with the score, its evolution and the factors behind it":
     "Nouvelle page Mon MQS avec le score, son évolution et les facteurs qui l’expliquent",
   "Previous MQS page, a dense table of rates":
